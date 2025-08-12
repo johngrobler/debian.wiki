@@ -9,7 +9,7 @@ For ScreenConnect Host access, download and execute the script when joining a ma
 `chmod 777 ScreenConnect.ClientSetup.sh`<br>
 `./ScreenConnect.ClientSetup.sh`
 
-If not already available, install the Java Runtime Environment:
+If not already available, install the Java Runtime Environment:<br>
 `apt install default-jre`
 
 You should be able to access and join a ScreenConnect Host session now!
